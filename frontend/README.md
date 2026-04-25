@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 Verdict Frontend
 
-## Getting Started
+A premium, interactive user interface for the Verdict CP platform.
 
-First, run the development server:
+## 🛠️ Tech Stack
+- **Next.js 15**: Leveraging App Router for optimized performance.
+- **React 19**: Utilizing the latest React features and hooks.
+- **React Flow**: Powering the interactive roadmap graph.
+- **Tailwind CSS 4.0**: Modern, utility-first styling with high performance.
+- **Lucide React**: For beautiful, consistent iconography.
 
+## ✨ Key Features
+- **Interactive Roadmap**: A zoomable, pannable directed graph of learning topics.
+- **Dynamic Dashboard**: Personalized progress tracking with activity heatmaps.
+- **Responsive Design**: Fully optimized for desktop and mobile viewing.
+- **Dark Mode First**: Premium aesthetic designed for long coding sessions.
+
+## 🚀 Development Setup
+
+### 1. Install Dependencies
 ```bash
-npm run dev
+bun install
 # or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Environment Setup
+Create a `.env.local` file:
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8080/api
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Run Development Server
+```bash
+bun dev
+# or
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Structure
+- `/app`: Routing and layout logic.
+- `/components`: UI components (including `/ui` for shadcn elements).
+- `/lib`: API client hooks and utility functions.
+- `/public`: Static assets and branding.
